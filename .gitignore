@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.web-ext-profile/
+web-ext-artifacts/
+# 360 audit reports list weaknesses: never published (public repository)
+.claude/audit/
