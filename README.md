@@ -1,17 +1,28 @@
+```text
+███████╗██╗██████╗ ███████╗██╗  ██╗██╗███████╗████████╗ ██████╗ ██████╗ ██╗   ██╗
+██╔════╝██║██╔══██╗██╔════╝██║  ██║██║██╔════╝╚══██╔══╝██╔═══██╗██╔══██╗╚██╗ ██╔╝
+█████╗  ██║██████╔╝█████╗  ███████║██║███████╗   ██║   ██║   ██║██████╔╝ ╚████╔╝
+██╔══╝  ██║██╔══██╗██╔══╝  ██╔══██║██║╚════██║   ██║   ██║   ██║██╔══██╗  ╚██╔╝
+██║     ██║██║  ██║███████╗██║  ██║██║███████║   ██║   ╚██████╔╝██║  ██║   ██║
+╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝   ╚═╝
+           Timeline  ·  Full-text search  ·  Grouping  ·  Bulk delete
+```
+
 # FireHistory
 
 Firefox extension that shows your whole browsing history in a full-tab page.
 
 - List by date (Today, Yesterday, then day by day), or grouped by site, by visit count, or ungrouped.
 - "Last visit" view (one row per page) or "Every visit" view (one row per visit).
-- Date filter: "From" alone means that whole day; "From" + "to" means the range; times are optional. Shortcuts for Today, Yesterday, 7 days, 30 days.
+- Date filter: "From" alone means that whole day; "From" + "to" means the range; times are optional. Shortcuts for Today, Yesterday, 7 days, 30 days and All.
+- Sorting by most recent, oldest, most visited or title (A to Z).
 - Visit timeline (per hour, day or month depending on the period); clicking a bar zooms into that period.
-- Search in titles, addresses and the content of pages visited since installation (`site:example.com`, `"exact phrase"`). Pages without indexed content are matched on title and address.
+- Search in titles, addresses and the content of pages visited since installation (`site:example.com`, `"exact phrase"`; `Ctrl+F` focuses the search field). Pages without indexed content are matched on title and address. Indexing can be turned off, and the index emptied, from the footer of the page.
 - Clicking a page's visit count shows that page alone with all its visits (Esc to go back), with a "Delete this page" button.
 - Clear button in the search field (or Esc).
 - Multi-selection (Shift+click for a range, Ctrl+A for all) and deletion (Del).
 
-The interface is in French.
+The interface is in French. Requires Firefox 140 or later.
 
 ## Install
 
